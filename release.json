@@ -3,5 +3,5 @@
   "protocol": 2,
   "web": { "version": "0.1.0", "build": "3" },
   "android": { "version": "1.0.3", "build": "7" },
-  "ios": { "version": "1.0.0", "build": "1" }
+  "ios": { "version": "1.0.0", "build": "3" }
 }

@@ -37,10 +37,29 @@
 	<string>Localisation utile pour savoir ou est le chauffeur</string>
 	<key>NSLocationWhenInUseUsageDescription</key>
 	<string>Pendant votre trajet, Covia partage votre position avec ses participants, y compris écran verrouillé si vous activez le suivi. Arrêtez le partage à tout moment.</string>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>Covia utilise votre photothèque pour vous permettre de choisir une photo de profil.</string>
 	<key>UILaunchStoryboardName</key>
 	<string>LaunchScreen.storyboard</string>
-	<key>UIMainStoryboardFile</key>
-	<string>Main</string>
+	<key>UIApplicationSceneManifest</key>
+	<dict>
+		<key>UIApplicationSupportsMultipleScenes</key>
+		<false/>
+		<key>UISceneConfigurations</key>
+		<dict>
+			<key>UIWindowSceneSessionRoleApplication</key>
+			<array>
+				<dict>
+					<key>UISceneConfigurationName</key>
+					<string>Covia</string>
+					<key>UISceneDelegateClassName</key>
+					<string>$(PRODUCT_MODULE_NAME).SceneDelegate</string>
+					<key>UISceneStoryboardFile</key>
+					<string>Main</string>
+				</dict>
+			</array>
+		</dict>
+	</dict>
 	<key>UIRequiredDeviceCapabilities</key>
 	<array>
 		<string>armv7</string>

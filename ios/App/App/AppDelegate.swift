@@ -7,11 +7,11 @@ import FirebaseMessaging
 @UIApplicationMain
 class AppDelegate: UIResponder, UIApplicationDelegate {
 
-    var window: UIWindow?
-
     func application(_ application: UIApplication, didFinishLaunchingWithOptions launchOptions: [UIApplication.LaunchOptionsKey: Any]?) -> Bool {
-        FirebaseApp.configure()
-          application.registerForRemoteNotifications()
+        if FirebaseApp.app() == nil {
+            FirebaseApp.configure()
+        }
+        application.registerForRemoteNotifications()
         // Override point for customization after application launch.
         return true
     }

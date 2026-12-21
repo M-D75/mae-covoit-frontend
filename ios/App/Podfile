@@ -1,6 +1,7 @@
 require_relative '../../node_modules/@capacitor/ios/scripts/pods_helpers'
 
-platform :ios, '13.0'
+min_ios_version = '15.0'
+platform :ios, min_ios_version
 use_frameworks!
 
 # workaround to avoid Xcode caching of Pods that requires
@@ -32,4 +33,14 @@ end
 
 post_install do |installer|
   assertDeploymentTarget(installer)
+
+  # Keep generated Pods compatible with the minimum supported by our Xcode SDK.
+  installer.pods_project.targets.each do |target|
+    target.build_configurations.each do |config|
+      deployment_target = config.build_settings['IPHONEOS_DEPLOYMENT_TARGET']
+      if deployment_target.nil? || Gem::Version.new(deployment_target) < Gem::Version.new(min_ios_version)
+        config.build_settings['IPHONEOS_DEPLOYMENT_TARGET'] = min_ios_version
+      end
+    end
+  end
 end

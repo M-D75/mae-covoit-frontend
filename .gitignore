@@ -17,6 +17,15 @@ node_modules
 !/ios/App/
 !/ios/App/App/
 !/ios/App/App/TripTrackingPlugin.swift
+!/ios/App/App/SceneDelegate.swift
+!/ios/App/App/Assets.xcassets/
+!/ios/App/App/Assets.xcassets/AppIcon.appiconset/
+!/ios/App/App/Assets.xcassets/Splash.imageset/
+!/ios/App/App/Assets.xcassets/AppIcon.appiconset/*.png
+!/ios/App/App/Assets.xcassets/Splash.imageset/*.png
+/ios/App/App/GoogleService-Info.plist
+/.env.development
+/.env.production
 
 # local env files
 .env.local
